@@ -1,4 +1,13 @@
-Aplikacja prosta w obsłudze
-Wynik działania aplikacji w postaci porównania (np. 1:0 lub 0:1) co będzie ułatwieniem dla osób, które nie znają się na tej tematyce
-Dane o procesorach składowane w jednej bazie danych znajdującej się bezpośrednio na urządzeniu (w celu eliminacji problemu z brakiem dostępu do sieci Internet)
-Wyszukiwanie procesorów po rodzinie np. Intel Core i5, a następnie po modelu np. 7200u (dwa oddzielne spinnery)
+ - Zrealizowano następujące podpunkty:
+11.01 Stworzenie repozytorium w github
+11.01 Instalacja środowiska
+12. 01 Określenie podstaw projektowych
+13.01 Zapoznanie się z innymi aplikacjami tego typu
+14.01 Określenie wymagań, wzorców takiego rodzaju aplikacji
+
+- W trakcie realizacji:
+14 – 27.01 Wykonywanie aplikacji
+
+- Pozostały do zrealizowania:
+27.01 Testy aplikacji na urządzeniach rzeczywistych
+29.01 Dodanie do repozytorium w github ostatecznego kodu
