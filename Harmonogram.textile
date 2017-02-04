@@ -4,10 +4,6 @@
 12. 01 Określenie podstaw projektowych
 13.01 Zapoznanie się z innymi aplikacjami tego typu
 14.01 Określenie wymagań, wzorców takiego rodzaju aplikacji
-
-- W trakcie realizacji:
 14 – 27.01 Wykonywanie aplikacji
-
-- Pozostały do zrealizowania:
 27.01 Testy aplikacji na urządzeniach rzeczywistych
 29.01 Dodanie do repozytorium w github ostatecznego kodu
