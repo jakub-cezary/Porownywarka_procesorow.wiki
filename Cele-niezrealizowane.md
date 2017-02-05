@@ -4,5 +4,5 @@
 | Niezrealizowane cele:             | Powód                |
 | ----------------------------------|:--------------------:|
 | wyszukiwanie za pomocą benchmarku |                      |
-|                                   |                      |
+| rysowanie wykresu słupkowego      |                    |
 |                                   |                      |
