@@ -1,4 +1,4 @@
-Celem aplikacji są:
+###Celem aplikacji są:
 * Umożliwienie w prosty i przejrzysty sposób porównia procesorów w notebookach
 * Wynik działania aplikacji w postaci porównania (np. 1:0 lub 0:1) co będzie ułatwieniem dla osób, które nie znają się na tej tematyce
 * Dodatkowo wynik liczbowy porównujący wartości testu benchmark dla wybranych procesorów
