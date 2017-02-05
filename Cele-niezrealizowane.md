@@ -4,6 +4,6 @@
 | Niezrealizowane cele:             | Powód                        |
 | ----------------------------------|:----------------------------:|
 | wyszukiwanie za pomocą benchmarku | brak takiego który obejmował |
-                                     by wszystkie procesory z bazy 
+|                                   | by wszystkie procesory z bazy| 
 | rysowanie wykresu słupkowego      |                              |
 |                                   |                              |
