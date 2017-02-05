@@ -1,3 +1,4 @@
+###Zreazliowane cele:
 * Aplikacja prosta w obsłudze
 * Wynik działania aplikacji w postaci porównania (np. 1:0 lub 0:1) co będzie ułatwieniem dla osób, które nie znają się   na tej tematyce
 * Dane o procesorach składowane w jednej bazie danych znajdującej się bezpośrednio na urządzeniu (w celu eliminacji problemu z brakiem dostępu do sieci Internet)
