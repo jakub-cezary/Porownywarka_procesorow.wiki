@@ -5,4 +5,4 @@
 * Dodatkowo postać wyniku jako wykres słupkowy porównujący oba wybrane procesory,
 * Dane o procesorach składowane w jednej bazie danych znajdującej się bezpośrednio na urządzeniu (w celu eliminacji problemu z brakiem dostępu do sieci Internet),
 * W celu ułatwienia wyszukiwania procesorów, odbywać się będzie poprzez Wyszukiwanie procesorów po rodzinie np. Intel Core i5, a następnie po modelu np. 7200u - dwa oddzielne spinnery,
-* aplikacja nie powinna nadmiernie obciążać, wykorzystywać zasobów.
+* Aplikacja nie powinna nadmiernie obciążać, wykorzystywać zasobów.
