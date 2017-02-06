@@ -7,3 +7,4 @@
 14 – 27.01 Wykonywanie aplikacji
 27.01 Testy aplikacji na urządzeniach rzeczywistych
 29.01 Dodanie do repozytorium w github ostatecznego kodu
+30.01-05.02 - Optymalizacja kodu, przeniesienia na ORM
